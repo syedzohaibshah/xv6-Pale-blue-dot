@@ -107,3 +107,12 @@ sys_uptime(void)
   release(&tickslock);
   return xticks;
 }
+
+//return amount of kernal memory
+
+uint64
+sys_kmemfree(void)
+{
+  return (uint64) kmemfree();
+
+}
